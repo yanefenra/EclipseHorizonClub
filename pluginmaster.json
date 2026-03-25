@@ -1,6 +1,6 @@
 [
   {
-    "Author": "DEINNAME",
+    "Author": "yanefenra",
     "Name": "Eclipse Horizon Club",
     "InternalName": "EclipseHorizonClub",
     "AssemblyVersion": "1.0.0.0",
@@ -13,9 +13,9 @@
       "staff",
       "dj"
     ],
-    "RepoUrl": "https://github.com/DEINNAME/EclipseHorizonClubPlugin",
-    "DownloadLinkInstall": "https://github.com/DEINNAME/EclipseHorizonClubPlugin/releases/latest/download/EclipseHorizonClub.zip",
-    "DownloadLinkUpdate": "https://github.com/DEINNAME/EclipseHorizonClubPlugin/releases/latest/download/EclipseHorizonClub.zip",
+    "RepoUrl": "https://github.com/yanefenra/EclipseHorizonClub",
+    "DownloadLinkInstall": "https://github.com/yanefenra/EclipseHorizonClub/releases/latest/download/EclipseHorizonClub.zip",
+    "DownloadLinkUpdate": "https://github.com/yanefenra/EclipseHorizonClub/releases/latest/download/EclipseHorizonClub.zip",
     "Punchline": "Club-Management direkt in FFXIV."
   }
 ]
