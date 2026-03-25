@@ -1,0 +1,21 @@
+[
+  {
+    "Author": "DEINNAME",
+    "Name": "Eclipse Horizon Club",
+    "InternalName": "EclipseHorizonClub",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "FFXIV Club Plugin mit Events, Staff, DJ Line-up, Rollen und Popup-Verwaltung.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "club",
+      "events",
+      "ui",
+      "staff",
+      "dj"
+    ],
+    "RepoUrl": "https://github.com/DEINNAME/EclipseHorizonClubPlugin",
+    "DownloadLinkInstall": "https://github.com/DEINNAME/EclipseHorizonClubPlugin/releases/latest/download/EclipseHorizonClub.zip",
+    "DownloadLinkUpdate": "https://github.com/DEINNAME/EclipseHorizonClubPlugin/releases/latest/download/EclipseHorizonClub.zip",
+    "Punchline": "Club-Management direkt in FFXIV."
+  }
+]
